@@ -1,0 +1,6 @@
+{
+  "name": "Tabac — Tactile Pack Atelier",
+  "description": "An interactive mobile-first showcase of hyper-tactile squircle cigarette packs with spring-physics lid opening, unstacking animations, and an iOS liquid-glass bottom sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
